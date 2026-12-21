@@ -1,8 +1,8 @@
-# current-pacific-ch-id-west-papua-small-arms
+# moana-melanesia-ch-id-west-papua-small-arms-master-litigation
 
 **Track:** `Current` (Track B) - **Continent:** `pacific` - **Offending nation:** `CH` - **Location:** `ID-West-Papua` - **Event:** Swiss small arms (assault rifles, submachine guns, pistols) in Indonesian forces' West Papua inventory
 
-This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `current-pacific-us-id-west-papua-december-2026-unrest` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
+This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
 
 ## Scope
 
